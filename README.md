@@ -1,57 +1,161 @@
+markdown
 <p align="center">
   <a href="https://x.com/OpenAnalystInc"><img src="https://img.shields.io/badge/twitter-follow/OpenAnalystInc?style=flat&logo=x&color=555" alt="X (Twitter)"></a>
   <a href="https://discord.gg/Nr9UTZub"><img src="https://img.shields.io/badge/Discord-OpenAnalyst-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.reddit.com/r/OpenAnalyst/"><img src="https://img.shields.io/badge/Reddit-OpenAnalyst-FF4500?style=flat&logo=reddit&logoColor=white" alt="Reddit OpenAnalyst"></a>
   <a href="https://www.linkedin.com/in/openanalyst-inc/"><img src="https://img.shields.io/badge/LinkedIn-openanalyst--inc-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/people/OpenAnalyst/61579648771575/"><img src="https://img.shields.io/badge/Facebook-OpenAnalyst-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://huggingface.co/OpenAnalyst"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-OpenAnalyst-yellow" alt="Hugging Face"></a>
-  <a href="https://www.instagram.com/openanalyst/"><img src="https://img.shields.io/badge/Instagram-openanalyst-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.kaggle.com/openanalystinc"><img src="https://img.shields.io/badge/Kaggle-openanalystinc-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://medium.com/@openanalystinc"><img src="https://img.shields.io/badge/Medium-OpenAnalyst-00AB6C?style=flat&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://substack.com/@openanalyst"><img src="https://img.shields.io/badge/Substack-OpenAnalyst-FF6719?style=flat&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
-# 🚀 OpenAnalyst
+# 🚀 OpenAnalyst APZChain
 
-> Open-source VS Code AI agent specialized in **data analytics** and general coding related tasks. Merged features from [KiloCode](https://github.com/Kilo-Org/kilocode), [Roo Code](https://github.com/RooVetGit/Roo-Code), and [Cline](https://github.com/cline/cline).
+> AI agent متن‌باز برای VS Code که مخصوص **تحلیل داده‌های بلاکچین APZChain** و وظایف عمومی برنامه‌نویسی طراحی شده است. این پروژه ادغامی از ویژگی‌های [KiloCode](https://github.com/Kilo-Org/kilocode)، [Roo Code](https://github.com/RooVetGit/Roo-Code) و [Cline](https://github.com/cline/cline) به همراه قابلیت‌های اختصاصی تحلیل زنجیره APZChain است.
 
-- ✨ Generate code from natural language
-- 📊 **Data Analytics Mode** - Specialized AI assistance for data analytics tasks
-- ✅ Checks its own work
-- 🧪 Run terminal commands
-- 🌐 Automate the browser
-- 🤖 Latest AI models
-- 🎁 API keys option
+- ✨ تولید کد از زبان طبیعی
+- ⛓️ **حالت APZChain Analytics** – دستیار تخصصی برای تحلیل on-chain، قراردادهای هوشمند و تراکنش‌های APZChain
+- 📊 **حالت Data Analytics** – تحلیل داده، آمار و یادگیری ماشین
+- ✅ بررسی خودکار خروجی‌ها توسط agent
+- 🧪 اجرای دستورات ترمینال
+- 🌐 خودکارسازی مرورگر
+- 🤖 پشتیبانی از جدیدترین مدل‌های AI
+- 🎁 پشتیبانی از API Key شخصی
 
-- [Official OpenAnalyst.com Home page](https://openanalyst.com) (learn more)
+- [صفحه اصلی رسمی OpenAnalyst](https://openanalyst.com)
 
-## Key Features
+---
 
-- **Code Generation:** Generate code using natural language.
-- **Data Analytics Mode:** Specialized AI assistance for data science, statistics, and machine learning tasks.
-- **Task Automation:** Automate repetitive coding tasks.
-- **Automated Refactoring:** Refactor and improve existing code.
-- **MCP Server Marketplace**: Easily find, and use MCP servers to extend the agent capabilities.
-- **Multi-Mode Operation**: Seamlessly switch between specialized roles like **Data Analyst** (for planning data analysis), **Code** (for writing, modifying, and refactoring code), **Ask** (for getting answers and explanations), and **Debug** (for diagnosing and fixing software issues), with the flexibility to create your own custom modes.
+## ویژگی‌های کلیدی
 
-## Project Lineage and Features
+- **تولید کد با زبان طبیعی** – کد را با توصیف کلامی بسازید.
+- **حالت APZChain Analytics** – تحلیل تراکنش‌ها، کیف‌پول‌ها، قراردادهای هوشمند و رویدادهای شبکه APZChain.
+- **حالت Data Analytics** – پشتیبانی از `pandas`، `numpy`، `matplotlib`، `scikit-learn` و تحلیل آماری.
+- **تولید نمودار و بصری‌سازی داده** – راهنمایی هوشمند برای نمایش داده‌های on-chain.
+- **اتوماسیون وظایف تکراری** – خودکارسازی کارهای روزمره کدنویسی.
+- **ریفکتور خودکار** – بازسازی و بهبود کدهای موجود.
+- **MCP Server Marketplace** – یافتن و استفاده آسان از سرورهای MCP برای توسعه قابلیت‌های agent.
+- **حالت‌های چندگانه** – سوئیچ بی‌درنگ بین نقش‌های **Data Analyst**، **Code**، **Ask** و **Debug** و امکان ساخت حالت سفارشی.
 
-OpenAnalyst is a fork of [KiloCode](https://github.com/KiloCode/KiloCode), which itself is a fork of [Roo Code](https://github.com/RooVetGit/Roo-Code), which originated from [Cline](https://github.com/cline/cline). This lineage has allowed us to combine the best features from all three projects while adding our own innovations.
+---
 
-We're committed to merging the best of all worlds. OpenAnalyst combines all features from Cline, Roo Code, and KiloCode, plus adds several of our own enhancements. It represents the evolution of AI coding assistants, and we're continuously working to make it even better!
+## 📡 APZChain Integration
 
-OpenAnalyst supports the latest AI models including Claude 4 Sonnet and Opus, Gemini 2.5 Pro, and many others. **Note: Currently, you'll need to provide your own API keys for these services as our authentication system is still in development.**
+OpenAnalyst APZChain امکانات زیر را برای کار با شبکه APZChain فراهم می‌کند:
 
-OpenAnalyst includes the following key features from our predecessors (and enhancements of our own):
+| قابلیت | توضیح |
+|--------|-------|
+| 🔍 **Explorer Query** | جستجوی مستقیم تراکنش‌ها، بلاک‌ها و آدرس‌ها در APZChain |
+| 📜 **Smart Contract Analyzer** | بررسی و توضیح کد قراردادهای هوشمند مستقرشده روی APZChain |
+| 📈 **On-chain Metrics** | محاسبه شاخص‌های on-chain مانند TVL، حجم تراکنش، و فعالیت کیف‌پول‌ها |
+| 🧾 **Transaction Tracing** | ردیابی مسیر تراکنش‌ها و شناسایی الگوهای مشکوک |
+| 🪙 **Token Analytics** | تحلیل توکن‌های بومی و قراردادهای ERC-20/ERC-721 روی APZChain |
 
-- **MCP Server Marketplace**: Easily find and use MCP servers to extend the agent capabilities
-- **Smart alerts**: Receive real-time updates on task completion and progress
-- **Seamless AI integration**: Connect to multiple AI services with your preferred credentials
-- **Conversation refinement**: Edit and enhance your chat history for better context
-- **Git assistance**: Automatically generate descriptive commit messages from your code changes
-- **Data Analytics specialization**: Built-in expertise for pandas, numpy, matplotlib, scikit-learn, and statistical analysis
-- **Data visualization guidance**: AI-powered help with charts, graphs, and data presentation
+### پیش‌نیازها
 
-## Extension Development
+- Node.js نسخه ۲۰ یا بالاتر
+- VS Code نسخه ۱.۸۴ یا بالاتر
+- دسترسی به RPC endpoint شبکه APZChain (Mainnet / Testnet)
 
-For details on building and developing the extension, see [DEVELOPMENT.md](/DEVELOPMENT.md)
+### راه‌اندازی سریع
+
+```bash
+# کلون کردن مخزن
+git clone https://github.com/OpenAnalystInc/openanalyst-apzchain.git
+cd openanalyst-apzchain
+
+# نصب وابستگی‌ها
+npm install
+
+# بیلد افزونه
+npm run build
+
+# اجرا در حالت توسعه (F5 در VS Code)
+```
+
+تنظیمات APZChain
+
+در تنظیمات افزونه، مقادیر زیر را وارد کنید:
+
+```json
+{
+  "openanalyst.apzchain.rpcUrl": "https://rpc.apzchain.io",
+  "openanalyst.apzchain.explorerUrl": "https://explorer.apzchain.io",
+  "openanalyst.apzchain.chainId": 12345,
+  "openanalyst.apzchain.apiKey": "<YOUR_API_KEY>"
+}
+```
+
+⚠️ توجه: برای استفاده از مدل‌های هوش مصنوعی (Claude 4 Sonnet/Opus، Gemini 2.5 Pro و …) در حال حاضر باید کلید API خودتان را وارد کنید، چون سیستم احراز هویت داخلی همچنان در حال توسعه است.
+
+---
+
+🧬 تبار پروژه
+
+OpenAnalyst APZChain بر پایه زنجیره‌ی زیر شکل گرفته است:
+
+```
+Cline  →  Roo Code  →  KiloCode  →  OpenAnalyst  →  OpenAnalyst APZChain
+```
+
+این تبار باعث شده تمام قابلیت‌های سه پروژه اولیه به همراه بهبودهای اختصاصی OpenAnalyst و یکپارچه‌سازی با APZChain در یک افزونه واحد جمع شوند.
+
+---
+
+🧩 حالت‌های عملیاتی
+
+حالت کاربرد
+APZChain Analyst تحلیل داده‌های on-chain شبکه APZChain
+Data Analyst تحلیل داده با پایتون، Jupyter، آمار و ML
+Code نوشتن، تغییر و ریفکتور کد
+Ask پاسخ به سؤالات و توضیح مفاهیم
+Debug تشخیص و رفع باگ
+
+همچنین می‌توانید حالت‌های سفارشی خودتان را با استفاده از custom modes تعریف کنید.
+
+---
+
+🛠️ توسعه افزونه
+
+برای جزئیات بیلد و توسعه، فایل DEVELOPMENT.md را ببینید.
+
+اسکریپت‌های پرکاربرد
+
+```bash
+npm run build        # بیلد production
+npm run watch        # بیلد در حالت watch
+npm run test         # اجرای تست‌ها
+npm run lint         # اجرای linter
+npm run package      # ساخت فایل .vsix
+```
+
+---
+
+🤝 مشارکت
+
+از مشارکت شما استقبال می‌کنیم! لطفاً قبل از ارسال Pull Request:
+
+1. یک Issue برای شرح تغییر ایجاد کنید.
+2. از شاخه‌ی main یک branch جدید بسازید.
+3. تست‌ها و linter را اجرا کنید.
+4. PR خود را با توضیحات کامل ارسال کنید.
+
+---
+
+📄 لایسنس
+
+این پروژه تحت لایسنس Apache 2.0 منتشر می‌شود. برای جزئیات فایل LICENSE را ببینید.
+
+---
+
+🔗 لینک‌های مفید
+
+· 🌐 وب‌سایت OpenAnalyst
+· 📚 مستندات APZChain
+· 💬 Discord Community
+· 🐦 X (Twitter)
+· 🤗 Hugging Face
+
+---
+
+<p align="center"><em>ساخته شده با ❤️ توسط تیم OpenAnalyst</em></p>
+```
